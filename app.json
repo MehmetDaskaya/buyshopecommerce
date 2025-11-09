@@ -1,42 +1,61 @@
 {
   "expo": {
-    "name": "buyshopecommerce",
-    "slug": "buyshopecommerce",
-    "version": "1.0.0",
+    "name": "BuyShop",
+    "slug": "BuyShop",
+    "version": "1.1.4",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "buyshopecommerce",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "buildNumber": "10",
+      "bundleIdentifier": "com.dascent.BuyShopApp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDisplayName": "BuyShop"
+      }
     },
     "android": {
+      "package": "com.dascent.BuyShopApp",
+      "versionCode": 10,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
-    },
-    "web": {
-      "bundler": "metro",
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+      "androidStatusBar": {
+        "barStyle": "dark-content",
+        "backgroundColor": "#f9f9f9"
+      },
+      "androidNavigationBar": {
+        "barStyle": "dark-content",
+        "backgroundColor": "#f9f9f9"
+      }
     },
     "plugins": [
-      "expo-router",
       [
-        "expo-splash-screen",
+        "expo-build-properties",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "android": {
+            "usesCleartextTraffic": true
+          }
         }
       ]
     ],
-    "experiments": {
-      "typedRoutes": true
-    }
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "90486bc1-d7e7-4761-9ac8-02a9f21d6233"
+      }
+    },
+    "owner": "dascent"
   }
 }
